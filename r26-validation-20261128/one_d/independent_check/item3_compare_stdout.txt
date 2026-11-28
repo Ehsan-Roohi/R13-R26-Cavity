@@ -1,0 +1,31 @@
+u_w/sqrt(R T_w) = 0.209825   (sqrt(R T_w) = 238.294 m/s)
+
+published wall values of the ratio |q_x|/|q_y| (wall):   CSV (caller) vs my re-extraction of the raw paths
+  Kn=0.10  R26: qx 0.6628/0.6632  qy 0.6197/0.6199  ratio 1.0696/1.0697   |  R13: qx 0.7386/0.7389 qy 0.6180/0.6182 ratio 1.1952/1.1953
+  Kn=0.25  R26: qx 1.3018/1.3022  qy 1.0191/1.0195  ratio 1.2773/1.2773   |  R13: qx 1.4792/1.4796 qy 0.9967/0.9971 ratio 1.4840/1.4840
+  Kn=0.50  R26: qx 1.7756/1.7762  qy 1.2154/1.2158  ratio 1.4609/1.4609   |  R13: qx 1.9567/1.9573 qy 1.1431/1.1435 ratio 1.7117/1.7117
+  Kn=0.75  R26: qx 1.9171/1.9178  qy 1.2360/1.2364  ratio 1.5510/1.5510   |  R13: qx 2.0031/2.0038 qy 1.1155/1.1158 ratio 1.7958/1.7958
+  Kn=1.00  R26: qx 1.9239/1.9246  qy 1.2016/1.2020  ratio 1.6012/1.6012   |  R13: qx 1.9222/1.9229 qy 1.0432/1.0436 ratio 1.8426/1.8426
+
+ratio profile over the half gap  -0.5 <= y/H <= 0 :  wall value and r.m.s. difference / published wall value
+  Kn    published(R26)   A: wall  (A/pub-1)   rms      B: wall  (B/pub-1)   rms     |  published(R13)  linear R13: wall (R13/pub-1) rms
+  0.10   1.0697          0.6882   -35.7%     9.6%     1.0039    -6.2%     3.9%    |  1.1953          1.5287   +27.9%     8.0%
+  0.25   1.2773          0.7245   -43.3%    12.9%     1.1694    -8.4%     4.9%    |  1.4840          1.8349   +23.6%    10.1%
+  0.50   1.4609          0.5969   -59.1%    27.6%     1.3183    -9.8%     5.4%    |  1.7117          2.0757   +21.3%    11.0%
+  0.75   1.5510          0.4751   -69.4%    36.5%     1.3905   -10.4%     5.8%    |  1.7958          2.1564   +20.1%    10.9%
+  1.00   1.6012          0.3891   -75.7%    41.6%     1.4281   -10.8%     6.1%    |  1.8426          2.1855   +18.6%    10.3%
+
+same comparison with the caller's CSV as the only source of the published curves
+  Kn=0.10 pub 1.0696 | A 0.6882 (-35.7%) rms 9.6% | B 1.0039 (-6.1%) rms 4.0%
+  Kn=0.25 pub 1.2773 | A 0.7245 (-43.3%) rms 13.0% | B 1.1694 (-8.4%) rms 4.9%
+  Kn=0.50 pub 1.4609 | A 0.5969 (-59.1%) rms 27.6% | B 1.3183 (-9.8%) rms 5.4%
+  Kn=0.75 pub 1.5510 | A 0.4751 (-69.4%) rms 36.5% | B 1.3905 (-10.4%) rms 5.8%
+  Kn=1.00 pub 1.6012 | A 0.3891 (-75.7%) rms 41.6% | B 1.4281 (-10.8%) rms 6.1%
+
+calibration derived here from the tick marks:
+  Kn=0.10  30.2425 page units per W/m2, zero at page y = 563.191 (caller: ticks 502.65..623.66 for -2..2 -> 30.2525, zero 563.21)
+  Kn=0.25  30.2425 page units per W/m2, zero at page y = 563.191 (caller: ticks 502.65..623.66 for -2..2 -> 30.2525, zero 563.21)
+  Kn=0.50  30.2425 page units per W/m2, zero at page y = 563.191 (caller: ticks 502.65..623.66 for -2..2 -> 30.2525, zero 563.21)
+  Kn=0.75  30.2424 page units per W/m2, zero at page y = 379.831 (caller: ticks 502.65..623.66 for -2..2 -> 30.2525, zero 563.21)
+  Kn=1.00  30.2424 page units per W/m2, zero at page y = 379.831 (caller: ticks 502.65..623.66 for -2..2 -> 30.2525, zero 563.21)
+written item3_ratio_comparison.json

@@ -1,0 +1,14 @@
+rank of the kinetic relations: all odd-in-c_n weights up to degree 5: 14 of 14 ; paper's 12 weights: 12
+printed relation (linearised)   distance from span{all weights}   distance from span{paper's weights}   (relative)
+   (32)     1.46e-15   5.59e-15
+   (33)     1.97e-15   9.81e-15
+   (C1)     3.70e-15   5.76e-15
+   (C2)     2.36e-15   6.78e-15
+   (C3)     6.81e-16   5.69e-16
+   (C4)     1.26e-15   1.62e-15
+   (C5)     7.70e-16   9.88e-16
+   (C6)     1.19e-15   2.74e-15
+   (C7)     1.74e-15   4.76e-15
+   (C8)     2.49e-15   4.12e-15
+all ten printed relations are exact consequences of the diffuse wall with f^(5): True
+test of the test: (C3) with the sign of the psi_nnt term reversed -> distance 3.67e-02

@@ -1,0 +1,24 @@
+(1) resolution
+res_B_Kn1_N24                      |F| 1.7e-11  wall ratio 1.59869  u_gas/u_w 0.43126  m_xyy/q_y 2.01096  m_xxy/q_y 0.80283  sigma -0.104879  p(centre) 1.01264  (27 s)
+res_B_Kn1_N32                      |F| 3.7e-11  wall ratio 1.59869  u_gas/u_w 0.43126  m_xyy/q_y 2.01096  m_xxy/q_y 0.80283  sigma -0.104879  p(centre) 1.01264  (148 s)
+res_B_Kn0.1_N48                    |F| 3.3e-13  wall ratio 1.07019  u_gas/u_w 0.85682  m_xyy/q_y 1.39754  m_xxy/q_y 0.19216  sigma -0.027391  p(centre) 1.00662  (55 s)
+res_B_Kn0.1_N60                    |F| 2.5e-12  wall ratio 1.07019  u_gas/u_w 0.85682  m_xyy/q_y 1.39754  m_xxy/q_y 0.19216  sigma -0.027391  p(centre) 1.00662  (105 s)
+res_A_Kn1_N24                      |F| 2.3e-11  wall ratio 0.58995  u_gas/u_w 0.41616  m_xyy/q_y 2.03411  m_xxy/q_y 0.72002  sigma -0.106158  p(centre) 1.01210  (21 s)
+res_A_Kn1_N32                      |F| 5.2e-11  wall ratio 0.58995  u_gas/u_w 0.41616  m_xyy/q_y 2.03411  m_xxy/q_y 0.72002  sigma -0.106158  p(centre) 1.01210  (440 s)
+res_A_Kn0.1_N48                    |F| 8.4e-13  wall ratio 0.75534  u_gas/u_w 0.85530  m_xyy/q_y 1.38222  m_xxy/q_y 0.18144  sigma -0.027451  p(centre) 1.00661  (118 s)
+res_A_Kn0.1_N60                    |F| 8.8e-13  wall ratio 0.75534  u_gas/u_w 0.85530  m_xyy/q_y 1.38222  m_xxy/q_y 0.18144  sigma -0.027451  p(centre) 1.00661  (118 s)
+(2) sensitivity of version B
+B_Kn0.5_sutherland_mass            |F| 2.6e-12  wall ratio 1.46222  u_gas/u_w 0.58231  m_xyy/q_y 1.87830  m_xxy/q_y 0.59803  sigma -0.078992  p(centre) 1.01111  (54 s)
+B_Kn0.5_maxwell_mass               |F| 1.2e-12  wall ratio 1.46262  u_gas/u_w 0.58195  m_xyy/q_y 1.87881  m_xxy/q_y 0.59857  sigma -0.079056  p(centre) 1.01111  (18 s)
+B_Kn0.5_sutherland_pcentre         |F| 4.2e-12  wall ratio 1.46486  u_gas/u_w 0.57996  m_xyy/q_y 1.88162  m_xxy/q_y 0.60163  sigma -0.078539  p(centre) 1.00000  (18 s)
+B_Kn1_sutherland_mass              |F| 1.7e-11  wall ratio 1.59869  u_gas/u_w 0.43126  m_xyy/q_y 2.01096  m_xxy/q_y 0.80283  sigma -0.104879  p(centre) 1.01264  (11 s)
+B_Kn1_maxwell_mass                 |F| 2.3e-11  wall ratio 1.59898  u_gas/u_w 0.43083  m_xyy/q_y 2.01111  m_xxy/q_y 0.80331  sigma -0.104949  p(centre) 1.01264  (11 s)
+B_Kn1_sutherland_pcentre           |F| 1.8e-11  wall ratio 1.60056  u_gas/u_w 0.42850  m_xyy/q_y 2.01189  m_xxy/q_y 0.80597  sigma -0.104011  p(centre) 1.00000  (15 s)
+(3) wall-speed dependence at Kn = 0.5
+B_Kn0.5_uw5                        |F| 5.4e-13  wall ratio 13.19730  u_gas/u_w 0.58191  m_xyy/q_y 19.13069  m_xxy/q_y 0.59753  sigma -0.007871  p(centre) 1.00011  (10 s)
+B_Kn0.5_uw25                       |F| 2.1e-12  wall ratio 2.70864  u_gas/u_w 0.58201  m_xyy/q_y 3.80925  m_xxy/q_y 0.59765  sigma -0.039389  p(centre) 1.00278  (14 s)
+B_Kn0.5_uw50                       |F| 2.6e-12  wall ratio 1.46222  u_gas/u_w 0.58231  m_xyy/q_y 1.87830  m_xxy/q_y 0.59803  sigma -0.078992  p(centre) 1.01111  (15 s)
+A_Kn0.5_uw5                        |F| 4.4e-13  wall ratio 5.98469  u_gas/u_w 0.57144  m_xyy/q_y 18.82062  m_xxy/q_y 0.53468  sigma -0.007953  p(centre) 1.00011  (10 s)
+A_Kn0.5_uw25                       |F| 1.9e-12  wall ratio 1.27211  u_gas/u_w 0.57165  m_xyy/q_y 3.75125  m_xxy/q_y 0.53510  sigma -0.039790  p(centre) 1.00269  (11 s)
+A_Kn0.5_uw50                       |F| 3.1e-12  wall ratio 0.75332  u_gas/u_w 0.57233  m_xyy/q_y 1.85551  m_xxy/q_y 0.53642  sigma -0.079732  p(centre) 1.01074  (13 s)
+done
