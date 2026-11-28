@@ -1,0 +1,53 @@
+STF projector self-test (max error):  3.33e-16
+d_<y sigma_xy> factors: (xyy) 0.533333  (xxx) -0.400000
+d_<y m_xyy> factors : (xyyy) 0.535714 = 15/28 ? 0.535714 ; (xxxy) -0.214286 = -3/14 ? -0.214286
+d_<y m_xxx> factors : (xyyy) 0.000000 ; (xxxy) 0.250000 = 1/4
+
+=== version A ===  det P(lambda): degree 8, lowest power 2
+   roots lambda (units p/(mu sqrt(RT))): [-1.773556+1.842774e-26j -1.264975-2.818591e-28j -0.510199-2.445924e-37j
+  0.510199-2.510998e-37j  1.264975+8.330371e-27j  1.773556+1.154778e-38j]
+   closed-form quartic roots: 0.51019855 1.26497450 ; own rate of m_xxx sqrt(3 C1/2) = 1.77355575
+Kn=0.10  sigma/(pU/sqrt(RT))=-0.130276  u_gas(wall)/u_w=0.855010  qx(wall)/(sigma sqrt(RT))=+0.123457  mxyy(wall)/(sigma sqrt(RT))=+0.247133
+         checks: bulk residual (all tensor components) 3.9e-17, wall residual 1.7e-16, null-vector sv 5.4e-17, imag 5.8e-28, |c0| 1.5e-16
+         closed form - generic: 2.1e-15 ;  FD error N=200/400/800/1600: 2.2e-04 5.7e-05 1.4e-05 3.6e-06 (order 1.98), Richardson 3.1e-08
+Kn=0.25  sigma/(pU/sqrt(RT))=-0.255741  u_gas(wall)/u_w=0.714352  qx(wall)/(sigma sqrt(RT))=+0.108596  mxyy(wall)/(sigma sqrt(RT))=+0.243193
+         checks: bulk residual (all tensor components) 1.0e-16, wall residual 1.5e-15, null-vector sv 5.4e-17, imag 1.1e-27, |c0| 1.5e-16
+         closed form - generic: 7.8e-16 ;  FD error N=200/400/800/1600: 3.6e-05 9.2e-06 2.3e-06 5.8e-07 (order 1.99), Richardson 1.8e-09
+Kn=0.50  sigma/(pU/sqrt(RT))=-0.379023  u_gas(wall)/u_w=0.571427  qx(wall)/(sigma sqrt(RT))=+0.071568  mxyy(wall)/(sigma sqrt(RT))=+0.225691
+         checks: bulk residual (all tensor components) 1.3e-16, wall residual 7.7e-16, null-vector sv 5.4e-17, imag 1.6e-27, |c0| 5.3e-28
+         closed form - generic: 4.4e-16 ;  FD error N=200/400/800/1600: 9.0e-06 2.3e-06 5.7e-07 1.4e-07 (order 2.00), Richardson 9.6e-10
+Kn=0.75  sigma/(pU/sqrt(RT))=-0.453923  u_gas(wall)/u_w=0.480134  qx(wall)/(sigma sqrt(RT))=+0.047859  mxyy(wall)/(sigma sqrt(RT))=+0.203058
+         checks: bulk residual (all tensor components) 1.5e-16, wall residual 3.2e-16, null-vector sv 5.4e-17, imag 2.0e-27, |c0| 6.0e-28
+         closed form - generic: 1.9e-16 ;  FD error N=200/400/800/1600: 3.9e-06 9.7e-07 2.4e-07 5.7e-08 (order 2.00), Richardson 5.3e-09
+Kn=1.00  sigma/(pU/sqrt(RT))=-0.505126  u_gas(wall)/u_w=0.415106  qx(wall)/(sigma sqrt(RT))=+0.033894  mxyy(wall)/(sigma sqrt(RT))=+0.181573
+         checks: bulk residual (all tensor components) 1.7e-16, wall residual 8.7e-16, null-vector sv 5.4e-17, imag 2.2e-27, |c0| 6.5e-28
+         closed form - generic: 5.8e-16 ;  FD error N=200/400/800/1600: 2.1e-06 5.2e-07 1.3e-07 3.5e-08 (order 2.04), Richardson 4.1e-09
+
+=== version B ===  det P(lambda): degree 8, lowest power 2
+   roots lambda (units p/(mu sqrt(RT))): [-1.773556+6.866282e-38j -1.15307 +3.844715e-38j -0.559713-3.449298e-37j
+  0.559713-2.167820e-37j  1.15307 -1.733260e-35j  1.773556+9.689936e-38j]
+   closed-form quartic roots: 0.55971274 1.15307033 ; own rate of m_xxx sqrt(3 C1/2) = 1.77355575
+Kn=0.10  sigma/(pU/sqrt(RT))=-0.129993  u_gas(wall)/u_w=0.856547  qx(wall)/(sigma sqrt(RT))=+0.180423  mxyy(wall)/(sigma sqrt(RT))=+0.250440
+         checks: bulk residual (all tensor components) 3.1e-17, wall residual 5.1e-16, null-vector sv 4.5e-17, imag 1.6e-36, |c0| 1.5e-16
+         closed form - generic: 8.3e-16 ;  FD error N=200/400/800/1600: 2.1e-04 5.4e-05 1.4e-05 3.4e-06 (order 1.98), Richardson 2.7e-08
+Kn=0.25  sigma/(pU/sqrt(RT))=-0.254397  u_gas(wall)/u_w=0.718906  qx(wall)/(sigma sqrt(RT))=+0.176398  mxyy(wall)/(sigma sqrt(RT))=+0.248736
+         checks: bulk residual (all tensor components) 6.7e-17, wall residual 4.9e-16, null-vector sv 4.5e-17, imag 3.0e-36, |c0| 9.6e-37
+         closed form - generic: 1.1e-16 ;  FD error N=200/400/800/1600: 3.5e-05 8.7e-06 2.2e-06 5.5e-07 (order 1.99), Richardson 1.7e-09
+Kn=0.50  sigma/(pU/sqrt(RT))=-0.375105  u_gas(wall)/u_w=0.581910  qx(wall)/(sigma sqrt(RT))=+0.160962  mxyy(wall)/(sigma sqrt(RT))=+0.233627
+         checks: bulk residual (all tensor components) 1.0e-16, wall residual 9.5e-16, null-vector sv 4.5e-17, imag 4.4e-36, |c0| 1.4e-36
+         closed form - generic: 6.7e-16 ;  FD error N=200/400/800/1600: 8.4e-06 2.1e-06 5.3e-07 1.3e-07 (order 2.00), Richardson 3.1e-10
+Kn=0.75  sigma/(pU/sqrt(RT))=-0.448007  u_gas(wall)/u_w=0.494423  qx(wall)/(sigma sqrt(RT))=+0.144253  mxyy(wall)/(sigma sqrt(RT))=+0.210362
+         checks: bulk residual (all tensor components) 1.4e-16, wall residual 5.4e-16, null-vector sv 4.5e-17, imag 5.2e-36, |c0| 1.5e-16
+         closed form - generic: 2.2e-16 ;  FD error N=200/400/800/1600: 3.6e-06 9.0e-07 2.2e-07 5.7e-08 (order 2.00), Richardson 4.6e-09
+Kn=1.00  sigma/(pU/sqrt(RT))=-0.498029  u_gas(wall)/u_w=0.431303  qx(wall)/(sigma sqrt(RT))=+0.129242  mxyy(wall)/(sigma sqrt(RT))=+0.187665
+         checks: bulk residual (all tensor components) 1.5e-16, wall residual 1.1e-15, null-vector sv 4.5e-17, imag 5.7e-36, |c0| 3.0e-16
+         closed form - generic: 4.4e-16 ;  FD error N=200/400/800/1600: 1.9e-06 4.8e-07 1.2e-07 4.1e-08 (order 2.00), Richardson 1.5e-08
+
+=== linearised R13 (wall relations (32), (C3) without psi, Omega), and NSF with first-order slip ===
+Kn=0.10  R13: sigma=-0.132033 u_gas/u_w=0.841651 qx/sigma=+0.269972   NSF: sigma=-0.132981 u_gas/u_w=0.833333
+Kn=0.25  R13: sigma=-0.262282 u_gas/u_w=0.685115 qx/sigma=+0.263774   NSF: sigma=-0.265962 u_gas/u_w=0.666667
+Kn=0.50  R13: sigma=-0.391768 u_gas/u_w=0.526975 qx/sigma=+0.229519   NSF: sigma=-0.398942 u_gas/u_w=0.500000
+Kn=0.75  R13: sigma=-0.469992 u_gas/u_w=0.429207 qx/sigma=+0.194197   NSF: sigma=-0.478731 u_gas/u_w=0.400000
+Kn=1.00  R13: sigma=-0.522685 u_gas/u_w=0.362278 qx/sigma=+0.166132   NSF: sigma=-0.531923 u_gas/u_w=0.333333
+
+written item2_linear_couette.json

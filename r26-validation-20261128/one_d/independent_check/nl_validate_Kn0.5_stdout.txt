@@ -1,0 +1,37 @@
+== (1) linear limit, U = 0.0001, Kn = 0.5, N = 24 ==
+ R26 A: |F| history 1.6e-03 2.7e-08 3.9e-11 5.2e-14  (32.5 s)
+    sigma_over_pU          nonlinear code -0.37902306   exact linear -0.37902306   diff -2.2e-10
+    ugas_over_uw           nonlinear code +0.57142743   exact linear +0.57142743   diff 2.1e-10
+    qx_wall_over_sigma     nonlinear code +0.07156834   exact linear +0.07156834   diff 4.3e-09
+    mxyy_wall_over_sigma   nonlinear code +0.22569089   exact linear +0.22569089   diff -6.5e-10
+    mxxx_wall_over_sigma   nonlinear code -0.16926817   exact linear -0.16926817   diff 1.1e-09
+    Rxy_wall_over_sigma    nonlinear code -0.62090082   exact linear -0.62090082   diff -2.1e-09
+    even sector size (should be O(U^2)): max|theta-1| 2.56e-09, max|q_y| 2.17e-09
+ R26 B: |F| history 1.6e-03 2.3e-08 3.5e-11 9.5e-14  (6.6 s)
+    sigma_over_pU          nonlinear code -0.37510468   exact linear -0.37510468   diff -3.1e-10
+    ugas_over_uw           nonlinear code +0.58190956   exact linear +0.58190956   diff 9.0e-11
+    qx_wall_over_sigma     nonlinear code +0.16096177   exact linear +0.16096177   diff 4.0e-09
+    mxyy_wall_over_sigma   nonlinear code +0.23362693   exact linear +0.23362694   diff -9.4e-10
+    mxxx_wall_over_sigma   nonlinear code -0.17522020   exact linear -0.17522020   diff 1.4e-09
+    Rxy_wall_over_sigma    nonlinear code -0.36597518   exact linear -0.36597518   diff -3.0e-09
+    even sector size (should be O(U^2)): max|theta-1| 2.66e-09, max|q_y| 2.18e-09
+ R13 (none): |F| history 8.7e-04 1.4e-08 8.6e-12 7.7e-14
+    sigma_over_pU          nonlinear code -0.39176786   exact linear -0.39176786   diff -2.1e-10
+    ugas_over_uw           nonlinear code +0.52697541   exact linear +0.52697540   diff 7.2e-10
+    qx_wall_over_sigma     nonlinear code +0.22951862   exact linear +0.22951861   diff 4.3e-09
+ R13 (psiOmega): |F| history 8.7e-04 1.5e-08 8.9e-12 6.3e-14
+    sigma_over_pU          nonlinear code -0.39105897   exact linear -0.39105897   diff -2.1e-10
+    ugas_over_uw           nonlinear code +0.52006921   exact linear +0.52006921   diff 6.6e-10
+    qx_wall_over_sigma     nonlinear code +0.19146395   exact linear +0.19146394   diff 3.9e-09
+
+== (2),(3) full problem U = 0.209825, Kn = 0.5 ==
+ R26 A N=24: |F| 3.3e+00 1.2e-01 8.9e-04 4.4e-08 5.0e-12 2.8e-12 (63.4 s)
+ R26 A N=32: |F| 3.3e+00 1.4e-01 2.7e-03 8.6e-07 1.3e-11 4.5e-12 (74.7 s)
+    identities: max|q_y + s_xy u| 3.41e-16, range of p + s_yy 1.33e-15, range of s_xy 9.71e-17
+    resolution: sigma_over_pU -0.379993/-0.379993, ugas_over_uw 0.572333/0.572333, qx_wall_over_sigma 0.090465/0.090465, mxyy_wall_over_sigma 0.222828/0.222828, mxxx_wall_over_sigma -0.164599/-0.164599, Rxy_wall_over_sigma -0.630007/-0.630007
+    ratio |q_x|/|q_y| at the wall: 0.75332 ; theta at wall 1.00881, at centre 1.01127 ; symmetry u(+h)+u(-h) = -8.3e-16
+ R26 B N=24: |F| 3.3e+00 1.0e-01 5.3e-04 2.2e-08 5.9e-12 5.6e-12 (15.2 s)
+ R26 B N=32: |F| 3.3e+00 1.1e-01 7.7e-04 2.0e-07 1.1e-11 2.4e-12 (218.6 s)
+    identities: max|q_y + s_xy u| 4.12e-17, range of p + s_yy 1.78e-15, range of s_xy 9.71e-17
+    resolution: sigma_over_pU -0.376467/-0.376467, ugas_over_uw 0.582306/0.582306, qx_wall_over_sigma 0.178657/0.178657, mxyy_wall_over_sigma 0.229495/0.229495, mxxx_wall_over_sigma -0.168969/-0.168969, Rxy_wall_over_sigma -0.379005/-0.379005
+    ratio |q_x|/|q_y| at the wall: 1.46222 ; theta at wall 1.00909, at centre 1.01172 ; symmetry u(+h)+u(-h) = 1.3e-15

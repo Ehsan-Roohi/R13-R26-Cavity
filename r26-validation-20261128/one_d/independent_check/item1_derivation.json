@@ -1,0 +1,52 @@
+{
+ "sigma": {
+  "m": "1",
+  "q": "4/5",
+  "u": "2",
+  "exact": true
+ },
+ "q": {
+  "R": "1/2",
+  "Delta": "1/6",
+  "sigma": "1",
+  "theta": "5/2",
+  "rho": "0",
+  "exact": true
+ },
+ "m": {
+  "phi": "1",
+  "R": "3/7",
+  "sigma": "3",
+  "exact": true
+ },
+ "Delta": {
+  "Omega": "1",
+  "q": "8",
+  "u": "0",
+  "exact": true
+ },
+ "R": {
+  "psi": "1",
+  "m": "2",
+  "Omega": "2/5",
+  "q": "28/5",
+  "u": "0",
+  "exact": true
+ },
+ "two_step": {
+  "coef_m": "2",
+  "coef_q": "28/5",
+  "coef_Omega": "2/5",
+  "coef_u": "0",
+  "exact": true
+ },
+ "opposite_sign_violates_identity": true,
+ "appendixA": {
+  "Omega_Delta": "7/3",
+  "Omega_R": "4",
+  "psi_R": "27/7",
+  "psi_sigma": "0",
+  "phi_m": "4",
+  "phi_psi": "4/9"
+ }
+}
